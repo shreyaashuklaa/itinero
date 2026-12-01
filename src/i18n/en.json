@@ -1,0 +1,47 @@
+{
+  "nav": {
+    "destinations": "Destinations",
+    "planTrip": "Plan a Trip",
+    "myTrips": "My Trips",
+    "offline": "Offline",
+    "signIn": "Sign in",
+    "profile": "Profile",
+    "signOut": "Sign out"
+  },
+  "hero": {
+    "kicker": "A MODERN TRAVEL MAGAZINE FOR INDIA",
+    "title": "India, planned to the hour.",
+    "subtitle": "Editorial guides across all 28 states & 8 union territories, paired with an intelligent day-by-day route planner that works even without signal.",
+    "from": "From",
+    "destinations": "Destination(s)",
+    "duration": "Days & Nights",
+    "travellers": "Travellers",
+    "budget": "Budget",
+    "planCta": "Plan my trip",
+    "statesCovered": "36 States & UTs",
+    "placesCurated": "550+ Curated Places",
+    "offlineReady": "100% Free & Offline PWA"
+  },
+  "sections": {
+    "exploreStateKicker": "INTERACTIVE ATLAS",
+    "exploreStateTitle": "Explore by state",
+    "exploreStateSub": "Hover or select any state or union territory on the map to preview its season, highlights, and region guide.",
+    "trendingKicker": "CURATED FOR THIS MONTH",
+    "trendingTitle": "Trending this season",
+    "vibeKicker": "TRAVEL BY MOOD",
+    "vibeTitle": "Pick a vibe",
+    "sampleKicker": "LIVE ENGINE PREVIEW",
+    "sampleTitle": "See a sample itinerary",
+    "sampleSub": "Generated live by Itinero's clustering, opening-hour, and road-time engine—never static copy.",
+    "howKicker": "HOW IT WORKS",
+    "howTitle": "From spark to hour-by-hour plan",
+    "offlineKicker": "ZERO SIGNAL? NO PROBLEM.",
+    "offlineTitle": "Works offline, anywhere in India",
+    "budgetKicker": "TRANSPARENT INR MATH",
+    "budgetTitle": "Built-in trip budgeting"
+  },
+  "footer": {
+    "tagline": "Editorial India travel guide & offline-first itinerary planner.",
+    "credits": "Open map & knowledge data from OpenStreetMap, OSRM, Wikidata, and Wikimedia Commons."
+  }
+}

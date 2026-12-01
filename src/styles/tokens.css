@@ -1,0 +1,136 @@
+/* Itinero Editorial Design Tokens — Light, Dark, and Automatic Region Accents */
+
+:root {
+  /* Fixed Palette Tokens (always constant for photographic dark overlays & cream text) */
+  --paper: 38 47% 96%;        /* #FAF6EF */
+  --ink: 218 46% 10%;         /* #0E1726 */
+
+  /* Adaptive Semantic Surfaces & Typography */
+  --background: 38 47% 96%;   /* #FAF6EF */
+  --surface: 0 0% 100%;       /* #FFFFFF */
+  --surface-alt: 36 30% 92%;  /* #F1EAE0 */
+  --foreground: 218 46% 10%;  /* #0E1726 */
+  --muted-ink: 215 16% 38%;   /* #525E6F */
+
+  /* Brand Accents */
+  --saffron: 30 89% 55%;      /* #F28C28 */
+  --terracotta: 14 62% 47%;   /* #C2512E */
+  --teal: 175 77% 26%;        /* #0F766E */
+  --gold: 43 80% 46%;         /* #D4A017 */
+
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+  --primary: var(--saffron);
+  --primary-foreground: 218 46% 10%;
+  --secondary: 175 35% 91%;
+  --secondary-foreground: 175 77% 22%;
+  --muted: var(--surface-alt);
+  --muted-foreground: var(--muted-ink);
+  --accent: 30 85% 93%;
+  --accent-foreground: 14 62% 32%;
+  --destructive: 0 74% 46%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 36 26% 86%;
+  --input: 36 22% 82%;
+  --ring: var(--saffron);
+  --radius: 1rem;
+
+  /* Automatic Region Accent (default = pan-India saffron/terracotta) */
+  --region-accent: 30 89% 55%;
+  --region-accent-deep: 14 62% 47%;
+  --region-tint: 36 55% 93%;
+}
+
+/* Automatic Region-Aware Accents (set by State / Place context, never manual pills) */
+:root[data-region='rajasthan'] {
+  --region-accent: 14 62% 47%;
+  --region-accent-deep: 18 58% 36%;
+  --region-tint: 26 52% 92%;
+}
+
+:root[data-region='kerala'] {
+  --region-accent: 148 64% 26%;
+  --region-accent-deep: 152 68% 18%;
+  --region-tint: 145 42% 92%;
+}
+
+:root[data-region='himalayas'] {
+  --region-accent: 201 86% 36%;
+  --region-accent-deep: 206 82% 26%;
+  --region-tint: 201 65% 93%;
+}
+
+:root[data-region='coast'] {
+  --region-accent: 175 77% 26%;
+  --region-accent-deep: 180 78% 20%;
+  --region-tint: 176 50% 92%;
+}
+
+:root[data-region='northeast'] {
+  --region-accent: 85 58% 30%;
+  --region-accent-deep: 90 60% 21%;
+  --region-tint: 88 38% 92%;
+}
+
+.dark {
+  /* Adaptive Dark Surfaces (while keeping --paper & --ink constant for photo overlays) */
+  --background: 218 44% 8%;   /* #0B111C */
+  --surface: 218 40% 12%;     /* #121B2B */
+  --surface-alt: 218 34% 16%;
+  --foreground: 38 35% 94%;   /* #F5F1EA */
+  --muted-ink: 215 16% 68%;
+
+  --saffron: 30 90% 60%;
+  --terracotta: 14 68% 58%;
+  --teal: 172 66% 50%;
+  --gold: 43 78% 56%;
+
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+  --primary: var(--saffron);
+  --primary-foreground: 218 46% 10%;
+  --secondary: 175 40% 16%;
+  --secondary-foreground: 172 66% 78%;
+  --muted: var(--surface-alt);
+  --muted-foreground: var(--muted-ink);
+  --accent: 30 40% 18%;
+  --accent-foreground: 30 90% 74%;
+  --destructive: 0 72% 55%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 218 30% 20%;
+  --input: 218 28% 23%;
+  --ring: var(--saffron);
+
+  --region-accent: 30 90% 60%;
+  --region-accent-deep: 14 68% 58%;
+  --region-tint: 218 34% 16%;
+}
+
+.dark[data-region='rajasthan'] {
+  --region-accent: 14 68% 58%;
+  --region-tint: 16 32% 16%;
+}
+
+.dark[data-region='kerala'] {
+  --region-accent: 148 56% 48%;
+  --region-tint: 148 28% 14%;
+}
+
+.dark[data-region='himalayas'] {
+  --region-accent: 199 88% 58%;
+  --region-tint: 204 38% 16%;
+}
+
+.dark[data-region='coast'] {
+  --region-accent: 172 66% 50%;
+  --region-tint: 175 36% 14%;
+}
+
+.dark[data-region='northeast'] {
+  --region-accent: 85 55% 52%;
+  --region-tint: 88 26% 14%;
+}
