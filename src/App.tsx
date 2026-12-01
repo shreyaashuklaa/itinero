@@ -9,7 +9,10 @@ import { I18nProvider } from '@/i18n';
 import { AppLayout } from '@/components/layout/AppLayout';
 import { ProtectedRoute } from '@/components/auth/ProtectedRoute';
 import { HomePage } from '@/pages/HomePage';
+import { DestinationsPage } from '@/pages/DestinationsPage';
 import { StatePage } from '@/pages/StatePage';
+import { PlaceDetailPage } from '@/pages/PlaceDetailPage';
+import { SavedPlacesPage } from '@/pages/SavedPlacesPage';
 import { LoginPage } from '@/pages/LoginPage';
 import { SignupPage } from '@/pages/SignupPage';
 import { ForgotPasswordPage } from '@/pages/ForgotPasswordPage';
@@ -49,7 +52,10 @@ export function App() {
                   <Routes>
                     <Route element={<AppLayout />}>
                       <Route path="/" element={<HomePage />} />
+                      <Route path="/destinations" element={<DestinationsPage />} />
                       <Route path="/states/:slug" element={<StatePage />} />
+                      <Route path="/places/:slug" element={<PlaceDetailPage />} />
+                      <Route path="/saved" element={<SavedPlacesPage />} />
 
                       <Route path="/login" element={<LoginPage />} />
                       <Route path="/signup" element={<SignupPage />} />
@@ -57,27 +63,7 @@ export function App() {
                       <Route path="/reset-password" element={<ResetPasswordPage />} />
                       <Route path="/auth/callback" element={<AuthCallbackPage />} />
 
-                      {/* Subsequent Stages (3-8) will replace these routed previews with full pages */}
-                      <Route
-                        path="/destinations"
-                        element={
-                          <ComingSoonPage
-                            title="India Destinations Directory"
-                            phase="Explore Stage"
-                            description="Search, category & season filters, sorting, and infinite scroll across 550+ places across all 36 Indian states and union territories."
-                          />
-                        }
-                      />
-                      <Route
-                        path="/places/:slug"
-                        element={
-                          <ComingSoonPage
-                            title="Place Editorial Guide"
-                            phase="Explore Stage"
-                            description="Full photo gallery, Leaflet map, opening hours, Indian/foreign/child entry fees, insider tips, nearby sights, and Add to Trip."
-                          />
-                        }
-                      />
+                      {/* Subsequent Stages (5-8) will replace these routed previews with full pages */}
                       <Route
                         path="/planner"
                         element={
@@ -115,16 +101,6 @@ export function App() {
                             title="India Emergency & Helplines"
                             phase="Travel Essentials"
                             description="112 national emergency, tourist helpline 1363, railway 139, medical & state helpline numbers available offline."
-                          />
-                        }
-                      />
-                      <Route
-                        path="/saved"
-                        element={
-                          <ComingSoonPage
-                            title="Saved Places"
-                            phase="User Library"
-                            description="Your bookmarked forts, beaches, trails, and food stops synced across devices."
                           />
                         }
                       />

@@ -542,7 +542,10 @@ export function ProfilePage() {
                 className="group overflow-hidden rounded-2xl border border-border bg-surface shadow-sm flex flex-col justify-between transition-shadow hover:shadow-md"
               >
                 <div>
-                  <div className="relative h-48 overflow-hidden">
+                  <Link
+                    to={`/places/${place.slug}`}
+                    className="block relative h-48 overflow-hidden focus:outline-none focus:ring-2 focus:ring-saffron"
+                  >
                     <BlurImage
                       src={place.image}
                       blurColor={place.blurColor}
@@ -560,11 +563,11 @@ export function ProfilePage() {
                       <p className="text-[11px] font-semibold uppercase tracking-wider text-saffron">
                         {place.city}, {place.stateName}
                       </p>
-                      <h3 className="font-display text-xl font-semibold leading-snug">
+                      <h3 className="font-display text-xl font-semibold leading-snug group-hover:underline">
                         {place.name}
                       </h3>
                     </div>
-                  </div>
+                  </Link>
 
                   <div className="p-4 space-y-2.5">
                     <p className="text-xs sm:text-sm text-muted-ink line-clamp-2">
