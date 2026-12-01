@@ -14,6 +14,7 @@ import {
 import { useAuth } from '@/contexts/AuthContext';
 import { useTheme } from '@/contexts/ThemeContext';
 import { useI18n } from '@/i18n';
+import { useAiStore } from '@/stores/useAiStore';
 import { getInitials } from '@/lib/utils';
 import { ItineroLogo } from '@/components/brand/ItineroLogo';
 import { Button } from '@/components/ui/button';
@@ -34,6 +35,7 @@ export function Navbar() {
   const { user, profile, guest, isSignedIn, isGuest, signOut } = useAuth();
   const { resolvedTheme, toggleTheme } = useTheme();
   const { lang, toggleLang, t } = useI18n();
+  const openAiDrawer = useAiStore((s) => s.openDrawer);
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -107,6 +109,20 @@ export function Navbar() {
 
         {/* Controls */}
         <div className="flex items-center gap-1.5 sm:gap-2">
+          <button
+            type="button"
+            onClick={() => openAiDrawer()}
+            aria-label="Ask Itinero AI"
+            className={`hidden md:inline-flex h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-semibold transition-colors ${
+              overHero
+                ? 'border-white/25 bg-white/10 text-paper hover:bg-white/20'
+                : 'border-border bg-surface/80 text-foreground hover:border-saffron hover:bg-saffron/10'
+            }`}
+          >
+            <Sparkles className="h-3.5 w-3.5 text-saffron" />
+            <span>Ask AI</span>
+          </button>
+
           <button
             type="button"
             onClick={toggleLang}

@@ -19,6 +19,7 @@ import { ForgotPasswordPage } from '@/pages/ForgotPasswordPage';
 import { ResetPasswordPage } from '@/pages/ResetPasswordPage';
 import { AuthCallbackPage } from '@/pages/AuthCallbackPage';
 import { ProfilePage } from '@/pages/ProfilePage';
+import { PlannerPage } from '@/pages/PlannerPage';
 import { ComingSoonPage } from '@/pages/ComingSoonPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 
@@ -63,17 +64,7 @@ export function App() {
                       <Route path="/reset-password" element={<ResetPasswordPage />} />
                       <Route path="/auth/callback" element={<AuthCallbackPage />} />
 
-                      {/* Subsequent Stages (5-8) will replace these routed previews with full pages */}
-                      <Route
-                        path="/planner"
-                        element={
-                          <ComingSoonPage
-                            title="Interactive Trip Planner & Map"
-                            phase="Planner Stage"
-                            description="Drag-and-drop day timelines, OSRM transit chips, meal & buffer slots, and sticky Leaflet route map."
-                          />
-                        }
-                      />
+                      <Route path="/planner" element={<PlannerPage />} />
                       <Route
                         path="/budget"
                         element={
