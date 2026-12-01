@@ -59,7 +59,6 @@ export function AiConciergeDrawer() {
   const {
     isOpen,
     messages,
-    lastMode,
     pendingPrompt,
     openDrawer,
     closeDrawer,
@@ -244,16 +243,11 @@ export function AiConciergeDrawer() {
                   <Bot className="h-5 w-5" />
                 </div>
                 <div className="min-w-0">
-                  <div className="flex items-center gap-2">
-                    <h2 className="font-display text-base font-semibold truncate">
-                      Itinero AI Concierge
-                    </h2>
-                    <span className="rounded-full bg-teal/15 px-2 py-0.5 text-[10px] font-semibold text-teal shrink-0">
-                      {lastMode === 'gemini' ? 'Gemini + RAG' : 'Agentic RAG'}
-                    </span>
-                  </div>
+                  <h2 className="font-display text-base font-semibold truncate">
+                    Itinero AI Concierge
+                  </h2>
                   <p className="text-[11px] text-muted-ink truncate">
-                    Grounded across 551 places, 36 states &amp; live route tools
+                    551 places, 36 states &amp; live route planning
                   </p>
                 </div>
               </div>
@@ -290,7 +284,7 @@ export function AiConciergeDrawer() {
                 <div className="space-y-4">
                   <div className="rounded-2xl border border-border bg-surface p-4 space-y-2">
                     <p className="text-xs font-semibold uppercase tracking-[0.16em] text-terracotta">
-                      Agentic Travel Copilot
+                      Your India Travel Concierge
                     </p>
                     <p className="text-sm text-foreground leading-relaxed">
                       Ask me to discover places, check best months &amp; entry fees, find inns or
